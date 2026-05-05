@@ -158,29 +158,14 @@ fun_fact: "I build bots that work while I sleep 🤖"
 
 <div align="center">
 
-<a href="https://github.com/cnmasud/Google-Sheets-to-Telegram-bot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cnmasud&repo=Google-Sheets-to-Telegram-bot&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="Telegram Bot" />
-</a>
-&nbsp;
-<a href="https://github.com/cnmasud/FitFlexTrack">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cnmasud&repo=FitFlexTrack&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="FitFlexTrack" />
-</a>
-
-<a href="https://github.com/cnmasud/cfnb">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cnmasud&repo=cfnb&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="CFNB" />
-</a>
-&nbsp;
-<a href="https://github.com/cnmasud/MazeGame-C">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cnmasud&repo=MazeGame-C&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="MazeGame" />
-</a>
-
-<a href="https://github.com/cnmasud/Data_Structure">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cnmasud&repo=Data_Structure&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="Data Structure" />
-</a>
-&nbsp;
-<a href="https://github.com/cnmasud/Mern-starter">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cnmasud&repo=Mern-starter&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="MERN Starter" />
-</a>
+| # | Project | Description | Tech |
+|---|---------|-------------|------|
+| 🤖 | [**Google-Sheets-to-Telegram-bot**](https://github.com/cnmasud/Google-Sheets-to-Telegram-bot) | Serverless Telegram bot that reads/writes Google Sheets, deployed on Cloudflare Workers | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
+| 💪 | [**FitFlexTrack**](https://github.com/cnmasud/FitFlexTrack) | Health & Exercise Logger application | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| ☁️ | [**cfnb**](https://github.com/cnmasud/cfnb) | Auto Cloudflare CDN node optimizer with TCP latency + bandwidth testing | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Cloudflare](https://img.shields.io/badge/-Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) |
+| 🎮 | [**MazeGame-C**](https://github.com/cnmasud/MazeGame-C) | Maze game built in C | ![C](https://img.shields.io/badge/-C-00599C?style=flat-square&logo=c&logoColor=white) |
+| 📚 | [**Data_Structure**](https://github.com/cnmasud/Data_Structure) | Data Structures & Algorithms implementations | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
+| 🌐 | [**Mern-starter**](https://github.com/cnmasud/Mern-starter) | MERN stack boilerplate project | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white) |
 
 </div>
 
@@ -196,7 +181,7 @@ fun_fact: "I build bots that work while I sleep 🤖"
   <img src="https://img.shields.io/badge/GitHub-cnmasud-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 &nbsp;
-<a href="mailto:your.email@example.com">
+<a href="mailto:masudkhanvv@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
