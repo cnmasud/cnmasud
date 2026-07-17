@@ -4,9 +4,11 @@
 </div>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Python+%7C+TypeScript+%7C+Kotlin+%7C+JavaScript;Android+%7C+Vue.js+%7C+MERN+Stack+%7C+Cloudflare;Automation+%7C+APIs+%7C+AI+Tools+%7C+Open+Source" alt="Typing SVG" />
-  </a>
+  <strong><code>Python</code> | <code>TypeScript</code> | <code>Kotlin</code> | <code>JavaScript</code></strong>
+</p>
+
+<p align="center">
+  Android | Vue.js | MERN Stack | Cloudflare | Automation | APIs | AI Tools | Open Source
 </p>
 
 <p align="center">
