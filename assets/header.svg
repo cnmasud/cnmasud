@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 260" role="img" aria-labelledby="title desc">
+  <title id="title">Masud Karim</title>
+  <desc id="desc">CS Student, Full-Stack and Android Developer, Cloudflare and AI Tools</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="52%" stop-color="#161B22" />
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00D9FF" />
+      <stop offset="100%" stop-color="#58A6FF" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000000" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <rect width="1400" height="260" fill="url(#bg)" />
+  <path d="M0 205 C 160 165, 300 245, 460 205 S 780 165, 940 205 S 1240 245, 1400 198 L1400 260 L0 260 Z" fill="#0B1220" opacity="0.85" />
+  <path d="M0 220 C 170 180, 330 255, 500 220 S 850 180, 1020 220 S 1260 255, 1400 210" fill="none" stroke="url(#accent)" stroke-width="4" opacity="0.55" />
+
+  <g filter="url(#shadow)">
+    <text x="700" y="115" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700" letter-spacing="4">MASUD KARIM</text>
+    <text x="700" y="160" text-anchor="middle" fill="#58A6FF" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500">CS Student • Full-Stack & Android Dev • Cloudflare & AI Tools</text>
+  </g>
+</svg>

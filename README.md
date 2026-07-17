@@ -1,6 +1,6 @@
 <!-- ===== HEADER ===== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:00D9FF&height=220&section=header&text=MASUD%20KARIM&fontSize=55&fontColor=FFFFFF&fontAlignY=36&desc=CS%20Student%20%E2%80%A2%20Full-Stack%20%26%20Android%20Dev%20%E2%80%A2%20Cloudflare%20%26%20AI%20Tools&descSize=16&descAlignY=62&descColor=58A6FF&animation=fadeIn" width="100%" />
+  <img src="assets/header.svg" width="100%" alt="Masud Karim header banner" />
 </div>
 
 <p align="center">
