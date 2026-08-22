@@ -14,7 +14,8 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=YYMASUD&label=Profile+Views&color=00D9FF&style=flat-square" />
   <a href="https://github.com/YYMASUD?tab=followers"><img src="https://img.shields.io/github/followers/YYMASUD?label=Followers&style=flat-square&color=00D9FF&labelColor=0D1117" /></a>
-  <a href="https://github.com/YYMASUD?tab=repositories"><img src="https://img.shields.io/badge/Repositories-69-00D9FF?style=flat-square&labelColor=0D1117" /></a>
+  <a href="https://github.com/YYMASUD?tab=repositories"><img src="https://img.shields.io/badge/Repositories-77-00D9FF?style=flat-square&labelColor=0D1117" /></a>
+  <a href="https://github.com/YYMASUD"><img src="https://img.shields.io/badge/Location-China%20🇨🇳-58A6FF?style=flat-square&labelColor=0D1117" /></a>
 </p>
 
 ---
@@ -27,8 +28,8 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 
 - 🚀 Building **Android VPN apps** (Jetpack Compose + Xray-core), **AI chatbots**, and **browser extensions**
 - 🧩 Experienced with **Python automation**, **Cloudflare Workers**, **Telegram bots**, and **data workflows**
-- 🌱 Growing into **TypeScript**, **Kotlin**, **Vue.js**, and **edge-computing** with Cloudflare
-- 📈 Maintains **69 public repositories** with active development across mobile, web, and CLI tools
+- 🌱 Growing into **TypeScript**, **Kotlin**, **Vue.js**, **Machine Learning**, and **edge-computing** with Cloudflare
+- 📈 Maintains **77 public repositories** with active development across mobile, web, and CLI tools
 - 🎯 Seeking collaboration, internships, and open-source opportunities
 
 ---
@@ -38,8 +39,9 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 - **Android apps** — VPN/proxy clients with Jetpack Compose, Xray-core, Material Design 3
 - **AI & browser tools** — ChatGPT-powered apps, anti-fingerprinting extensions (PhantomPrint)
 - **Serverless automation** — Telegram bots, REST APIs, and Cloudflare Workers/Pages edge tunnels
-- **Full-stack web apps** — Vue.js + Node.js e-commerce, MERN stack starters
-- **Learning projects** — Data structures in C/C++, NLP notebooks, Python scripts
+- **Full-stack web apps** — Vue.js + Node.js e-commerce, MERN stack starters, role-based dashboards
+- **Machine Learning & Data** — coursework, notebooks, NLP experiments, and data workflows
+- **Learning projects** — Data structures in C/C++, React fundamentals, Python scripts
 
 ---
 
@@ -72,7 +74,9 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" />
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 
@@ -94,9 +98,14 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 
 <p align="center">
   <a href="https://github.com/YYMASUD">
-    <img src="https://streak-stats.demolab.com?user=YYMASUD&theme=tokyonight&hide_border=true&background=0D1117&stroke=161B22&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=555555" />
+    <img src="https://github-readme-streak-stats.herokuapp.com?user=YYMASUD&theme=tokyonight&hide_border=true&background=0D1117&stroke=161B22&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=555555" />
   </a>
 </p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YYMASUD&bg_color=0D1117&color=00D9FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="95%" />
+</p>
+
 
 ---
 
@@ -109,12 +118,13 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 ### 📱 Mobile & AI
 - **[CloudNG](https://github.com/YYMASUD/CloudNG)** — Android VPN/proxy client with Jetpack Compose & Xray-core. Supports VMESS, VLESS, Trojan, Shadowsocks, WireGuard ⭐2
 - **[CloudGPT](https://github.com/YYMASUD/CloudGPT)** — AI chatbot app built with TypeScript
-- **[PhantomPrint](https://github.com/YYMASUD/PhantomPrint)** — Advanced anti-fingerprinting browser extension (MV3) — spoofs 140+ parameters, evades CreepJS/PixelScan
+- **[PhantomPrint](https://github.com/YYMASUD/PhantomPrint)** — Advanced anti-fingerprinting browser extension (MV3) — spoofs 140+ parameters, evades CreepJS/PixelScan ⭐1
 
 </td>
 <td width="50%" valign="top">
 
 ### 🌐 Web & Full-Stack
+- **[School-Internal-Announcements-Web-App](https://github.com/YYMASUD/School-Internal-Announcements-Web-App)** — Full-stack TypeScript app with role-based access, analytics & media support
 - **[Ecom](https://github.com/YYMASUD/Ecom)** — Vue.js e-commerce app deployed on Vercel
 - **[Vpn](https://github.com/YYMASUD/Vpn)** — Cloudflare Workers/Pages edge tunnel with admin panel & subscription generation ⭐1
 - **[Mern-starter](https://github.com/YYMASUD/Mern-starter)** — MERN boilerplate for modern web apps
@@ -127,24 +137,43 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 ### 🤖 Automation & Cloud
 - **[Google-Sheets-to-Telegram-bot](https://github.com/YYMASUD/Google-Sheets-to-Telegram-bot)** — Serverless Telegram bot integrated with Google Sheets & Cloudflare Workers
 - **[azure-vm-auto-deploy-](https://github.com/YYMASUD/azure-vm-auto-deploy-)** — Azure VM automated deployment scripts
-- **[cfnb](https://github.com/YYMASUD/cfnb)** — Cloudflare CDN node optimizer for faster content delivery
+- **[cf_ip_finder](https://github.com/YYMASUD/cf_ip_finder)** — Cloudflare IP finder & optimizer in Python
 
 </td>
 <td width="50%" valign="top">
 
-### 🎮 Games, Data & Tools
-- **[MazeGame-C](https://github.com/YYMASUD/MazeGame-C)** — Classic maze game in C++
-- **[Python-PPT-Generate](https://github.com/YYMASUD/Python-PPT-Generate)** — Auto-generates polished 22-slide PowerPoint presentations on algorithms
-- **[NLP](https://github.com/YYMASUD/NLP)** — Natural Language Processing notebooks (Jupyter)
+### 🧠 ML, Data, Games & Tools
+- **[Machine_Learning](https://github.com/YYMASUD/Machine_Learning)** — ML coursework, code snippets & beginner projects (Jupyter)
+- **[React-Essentials](https://github.com/YYMASUD/React-Essentials)** — Hands-on React fundamentals: components, props, state & hooks
+- **[Python-PPT-Generate](https://github.com/YYMASUD/Python-PPT-Generate)** — Auto-generates a polished 22-slide PowerPoint on Page Replacement Algorithms
 - **[Data_Structure](https://github.com/YYMASUD/Data_Structure)** — Data structures & algorithms in C++
 
 </td>
 </tr>
 </table>
 
+### 📌 Pinned Repositories
+
+<p align="center">
+  <a href="https://github.com/YYMASUD/CSV-Data-in-pyhon">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=CSV-Data-in-pyhon&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+  </a>
+  <a href="https://github.com/YYMASUD/FitFlexTrack">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=FitFlexTrack&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/YYMASUD/Google-sheet-Api">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=Google-sheet-Api&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+  </a>
+  <a href="https://github.com/YYMASUD/Habit-Tracking">
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=Habit-Tracking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+  </a>
+</p>
+
 <p align="center">
   <a href="https://github.com/YYMASUD?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_69_Repos_→-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/View_All_77_Repos_→-0D1117?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
