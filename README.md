@@ -88,17 +88,17 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 
 <p align="center">
   <a href="https://github.com/YYMASUD">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=YYMASUD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&count_private=true" height="170" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=YYMASUD&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9&count_private=true" height="170" />
   </a>
   &nbsp;
   <a href="https://github.com/YYMASUD">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=YYMASUD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=8" height="170" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=YYMASUD&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9&langs_count=8" height="170" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/YYMASUD">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=YYMASUD&theme=tokyonight&hide_border=true&background=0D1117&stroke=161B22&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=555555" />
+    <img src="https://streak-stats.demolab.com?user=YYMASUD&theme=tokyonight&hide_border=true&background=0D1117&stroke=161B22&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=555555" />
   </a>
 </p>
 
@@ -156,18 +156,18 @@ A motivated developer building full-stack apps, Android clients, AI-powered tool
 
 <p align="center">
   <a href="https://github.com/YYMASUD/CSV-Data-in-pyhon">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=CSV-Data-in-pyhon&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=YYMASUD&repo=CSV-Data-in-pyhon&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
   </a>
   <a href="https://github.com/YYMASUD/FitFlexTrack">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=FitFlexTrack&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=YYMASUD&repo=FitFlexTrack&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/YYMASUD/Google-sheet-Api">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=Google-sheet-Api&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=YYMASUD&repo=Google-sheet-Api&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
   </a>
   <a href="https://github.com/YYMASUD/Habit-Tracking">
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=YYMASUD&repo=Habit-Tracking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=YYMASUD&repo=Habit-Tracking&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9" />
   </a>
 </p>
 
